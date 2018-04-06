@@ -6,7 +6,7 @@ There are several steps required to add a new variant to build in ci.adoptopenjd
 
 # 1. Add new repositories for storing releases
 
-You typically need to create two new repositories for storing nightly builds and release builds. Some experimental variants like amber only need nightly builds.
+You typically need to create two new repositories for storing nightly builds and release builds. Some experimental variants like the _amber_ forest from OpenJDK only need nightly builds.
 
 1. Create a releases repo using this [link](https://github.com/organizations/AdoptOpenJDK/repositories/new) naming it `openjdk{version}-{variant}-releases` (e.g `openjdk8-openj9-releases`).
 2. Create a nightly repo using this [link](https://github.com/organizations/AdoptOpenJDK/repositories/new) naming it `openjdk{version}-{variant}-nightly` (e.g `openjdk8-openj9-nightly`).
