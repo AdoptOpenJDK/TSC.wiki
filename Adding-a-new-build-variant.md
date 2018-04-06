@@ -2,11 +2,11 @@ There are several steps required to add a new variant to build in ci.adoptopenjd
 
 # 0. Create an issue in TSC
 
-1. Create an [issue](https://github.com/AdoptOpenJDK/TSC/issues) in the TSC asking to have your variant added.  Please add which platforms you'd like supported, which versions of OpenJDK and what level of testing you'd like (jtreg + extras and or system tests and/or TCK/JCK tests).
+1. Create an [issue](https://github.com/AdoptOpenJDK/TSC/issues) in the TSC asking to have your variant added.  Please add which platforms you'd like supported, which versions of OpenJDK and what level of testing you'd like (jtreg + extras and/or system tests and/or JCK tests).
 
 # 1. Add new repositories for storing releases
 
-You typically need to create two new repositories for storing nightly builds and release builds. Some experimental variants like the _amber_ forest from OpenJDK only need nightly builds.
+You typically need to create two new repositories for storing nightly builds and release builds. Some experimental variants (like the _amber_ forest from OpenJDK) only need nightly builds.
 
 1. Create a releases repo using this [link](https://github.com/organizations/AdoptOpenJDK/repositories/new) naming it `openjdk{version}-{variant}-releases` (e.g `openjdk8-openj9-releases`).
 2. Create a nightly repo using this [link](https://github.com/organizations/AdoptOpenJDK/repositories/new) naming it `openjdk{version}-{variant}-nightly` (e.g `openjdk8-openj9-nightly`).
