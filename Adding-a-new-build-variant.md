@@ -2,7 +2,7 @@ There are several steps required to add a new variant to build in ci.adoptopenjd
 
 # 0. Create an issue in TSC
 
-1. Create an [issue](https://github.com/AdoptOpenJDK/TSC/issues) in the TSC asking to have your variant added.  Please add which platforms you'd like supported, which versions of OpenJDK and what level of testing you'd like (jtreg + extras and/or system tests and/or JCK tests).
+1. Create an [issue](https://github.com/AdoptOpenJDK/TSC/issues) in the TSC asking to have your variant added.  Please add which platforms you'd like supported, which versions of OpenJDK and what level of testing you'd like (jtreg + extras and/or system tests).
 
 # 1. Add new repositories for storing releases
 
