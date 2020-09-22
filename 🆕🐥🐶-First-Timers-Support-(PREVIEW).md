@@ -12,18 +12,18 @@ We are currently working on an issue template for issues that are labeled as a *
 
 # Workflow to create good first issues
 
-Whenever you assume that an issue could be a **`good first issue`** you should label it with the **`good first issue - candidate `** label. By doing so it can be reviewed and modified to become a **`good first issue`**.
+Whenever you assume that an issue could be a **`good first issue`** you should label it with the **`good first issue - candidate`** label. By doing so it can be reviewed and modified to become a **`good first issue`**.
 
-You can find a list of all issues that are labeled by **`good first issue - candidate `** [here](https://github.com/issues?q=org%3AAdoptOpenJDK+label%3A%22good+first+issue+-+candidate%22).
+You can find a list of all issues that are labeled by **`good first issue - candidate`** [here](https://github.com/issues?q=org%3AAdoptOpenJDK+label%3A%22good+first+issue+-+candidate%22).
 
-All issues that are labeled as **`good first issue - candidate `** should be reviewed and maybe refactored to become **`good first issue`** labeled issues. Here the following rules should be applied:
+All issues that are labeled as **`good first issue - candidate`** should be reviewed and maybe refactored to become **`good first issue`** labeled issues. Here the following rules should be applied:
 
 - The title of the issue must specify the problem
 - The description of the issue must be based on our [issue template](https://gist.github.com/hendrikebbers/0f9cdd18076343b3bbe5f2d162733b6e)
 - The issue should not contain any comments. Comments make it already harder to understand for a newbie. All relevant information that are in the comments should be added to the description of the issue. The comments should be removed afterwards. If this is not possible the best solution is to create a new issue for the **`good first issue`**, link it to the original one, and close the original one.
 - When defining the description of the issue it always makes sense to link to documentations or helpful files (maybe even directly to the code) to help a newcomer to find the right starting point to work on the issue
 
-Once the issue is refactored and reviewed it should be labeled as **`good first issue`** and the **`good first issue - candidate `** label should be removed. Next to this we should label all this issues with **`help wanted`** and **`Hacktoberfest`**.
+Once the issue is refactored and reviewed it should be labeled as **`good first issue`** and the **`good first issue - candidate`** label should be removed. Next to this we should label all this issues with **`help wanted`** and **`Hacktoberfest`**.
 
 
 
