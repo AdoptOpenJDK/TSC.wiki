@@ -8,7 +8,7 @@ You can find a list of all issues that are labeled by **`good first issue`** [he
 
 # Templates
 
-We are currently working on an issue template for issues that are labeled as a **`good first issue`**. You can find the current version of the template [here](https://gist.github.com/hendrikebbers/0f9cdd18076343b3bbe5f2d162733b6e). Next to this we plan to add a section about "First timers support" to each contributing.md file in all repositories. The current state of the section can be found [here](https://gist.github.com/hendrikebbers/0f9cdd18076343b3bbe5f2d162733b6e).
+We are currently working on an issue template for issues that are labeled as a **`good first issue`**. You can find the current version of the template [here](https://gist.github.com/hendrikebbers/8e4dec9ddea5e2a420080d1314af025f). Next to this we plan to add a section about "First timers support" to each contributing.md file in all repositories. The current state of the section can be found [here](https://gist.github.com/hendrikebbers/0f9cdd18076343b3bbe5f2d162733b6e).
 
 # Workflow to create good first issues
 
