@@ -25,5 +25,10 @@ All issues that are labeled as **`good first issue - candidate`** should be revi
 
 Once the issue is refactored and reviewed it should be labeled as **`good first issue`** and the **`good first issue - candidate`** label should be removed. Next to this we should label all this issues with **`help wanted`** and **`Hacktoberfest`**.
 
+# Links & Resources
 
-
+- [List of all issues that are labeled by **`good first issue`**](https://github.com/issues?q=org%3AAdoptOpenJDK+label%3A%22good+first+issue%22)
+- [List of all issues that are labeled by **`good first issue - candidate `**](https://github.com/issues?q=org%3AAdoptOpenJDK+label%3A%22good+first+issue+-+candidate%22)
+- [Current version of the issue template](https://gist.github.com/hendrikebbers/8e4dec9ddea5e2a420080d1314af025f)
+- [Current version of a section about "First timers support" for contributing.md files](https://gist.github.com/hendrikebbers/0f9cdd18076343b3bbe5f2d162733b6e)
+- [An example of a **`good first issue`**](https://github.com/AdoptOpenJDK/IcedTea-Web/issues/706)
