@@ -14,7 +14,7 @@ We are currently working on an issue template for issues that are labeled as a *
 
 Whenever you assume that an issue could be a **`good first issue`** you should label it with the **`good first issue - candidate`** label. By doing so it can be reviewed and modified to become a **`good first issue`**.
 
-In GitHub you can find [a list of all issues that are labeled by **`good first issue - candidate `**](https://github.com/issues?q=org%3AAdoptOpenJDK+label%3A%22good+first+issue+-+candidate%22).
+In GitHub you can find [a list of all issues that are labeled by **`good first issue - candidate `**](https://github.com/issues?q=org%3AAdoptOpenJDK+label%3A%22good+first+issue+-+candidate%22+is%3Aopen).
 
 All issues that are labeled as **`good first issue - candidate`** should be reviewed and maybe refactored to become **`good first issue`** labeled issues. Here the following rules should be applied:
 
@@ -28,7 +28,7 @@ Once the issue is refactored and reviewed it should be labeled as **`good first 
 # Links & Resources
 
 - [List of all issues that are labeled by **`good first issue`**](https://github.com/issues?q=org%3AAdoptOpenJDK+label%3A%22good+first+issue%22+is%3Aopen)
-- [List of all issues that are labeled by **`good first issue - candidate `**](https://github.com/issues?q=org%3AAdoptOpenJDK+label%3A%22good+first+issue+-+candidate%22)
+- [List of all issues that are labeled by **`good first issue - candidate `**](https://github.com/issues?q=org%3AAdoptOpenJDK+label%3A%22good+first+issue+-+candidate%22+is%3Aopen)
 - [Current version of the issue template](https://gist.github.com/hendrikebbers/8e4dec9ddea5e2a420080d1314af025f)
 - [Current version of a section about "First timers support" for contributing.md files](https://gist.github.com/hendrikebbers/0f9cdd18076343b3bbe5f2d162733b6e)
 - [An example of a **`good first issue`**](https://github.com/AdoptOpenJDK/IcedTea-Web/issues/706)
