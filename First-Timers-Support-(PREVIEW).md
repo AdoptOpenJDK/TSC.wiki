@@ -4,7 +4,7 @@ AdoptOpenJDK provides several issues that are labeled as **`good first issue`**.
 
 You can find [an example of a **`good first issue`** in the IcedTea-Web repository](https://github.com/AdoptOpenJDK/IcedTea-Web/issues/706).
 
-In GitHub you can find [a list of all issues that are labeled by **`good first issue`**](https://github.com/issues?q=org%3AAdoptOpenJDK+label%3A%22good+first+issue%22).
+In GitHub you can find [a list of all issues that are labeled by **`good first issue`**](https://github.com/issues?q=org%3AAdoptOpenJDK+label%3A%22good+first+issue%22+is%3Aopen).
 
 # Templates
 
